@@ -1,12 +1,8 @@
 # Course Management System
 
 ## About the Project
-The Course Management System is a database project developed using MySQL.  
-It is designed to manage student, course, department, instructor, and enrollment information.  
-It helps store and organize data in a structured way.  
-The project uses SQL queries to insert, update, delete, and retrieve records.  
-It also demonstrates relationships between tables using Primary Keys and Foreign Keys.  
-This project helps in understanding database concepts and practical SQL operations.
+The Course Management System is a database project developed using MySQL.It is designed to manage student, course, department, instructor, and enrollment information.It helps store and organize data in a structured way.  
+The project uses SQL queries to insert, update, delete, and retrieve records. It also demonstrates relationships between tables using Primary Keys and Foreign Keys.This project helps in understanding database concepts and practical SQL operations.
 
 ## Technologies Used
 - MySQL
